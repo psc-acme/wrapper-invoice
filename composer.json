@@ -1,0 +1,43 @@
+{
+    "name": "psc-acme/wrapper-invoice",
+    "description": "Package wrapper-invoice for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\WrapperInvoice\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "ramsey/uuid": "^4.0",
+        "predis/predis": "^2.0",
+        "league/commonmark": "^2.0",
+        "symfony/messenger": "^7.0",
+        "symfony/yaml": "^7.0",
+        "psc-acme/bridge-invoice": "^1.0",
+        "psc-acme/client-billing": "^1.0",
+        "psc-acme/worker-invoice": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "behat/behat": "^3.14"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
